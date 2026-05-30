@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>𝑩𝒂𝑫𝒓𝒐𝑶𝒐𝑳𝒂 | Profile</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;800&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="custom-cursor"></div>
+    <div id="spotlight"></div>
+
+    <div id="enter-screen" onclick="enterSite()">
+        <button class="enter-btn">[ ENTER ]</button>
+    </div>
+
+    <button id="volume-btn" onclick="toggleMusic()">
+        <i class="fa-solid fa-volume-high"></i>
+    </button>
+
+<div class="bg-video-container">
+    <div class="overlay"></div>
+</div>
+
+    <audio id="bg-music" src="https://files.catbox.moe/ef5xq0.mp3" loop></audio>
+
+    <main id="main-content">
+        <div class="profile-container">
+            
+            <div class="avatar-wrapper">
+                <div class="avatar-glow"></div>
+                <img src="https://files.kick.com/images/user/44733964/profile_image/conversion/e0619c54-7b8b-4b55-9dbb-9f5d618fd2fc-fullsize.webp" alt="Avatar" class="avatar-img" id="main-avatar">
+            </div>
+            
+            <h1 class="username">𝑩𝒂𝑫𝒓𝒐𝑶𝒐𝑳𝒂</h1>
+            <p class="bio">They are hypocritical, but their faces a.</p>
+            
+            <div class="discord-status-card">
+                <div class="status-avatar-side">
+                    <img src="https://files.kick.com/images/user/44733964/profile_image/conversion/e0619c54-7b8b-4b55-9dbb-9f5d618fd2fc-fullsize.webp" alt="Status Avatar" class="status-mini-img" id="discord-avatar">
+                    <span class="status-dot offline" id="status-dot"></span>
+                </div>
+                <div class="status-info">
+                    <span class="discord-tag">
+                        <span id="discord-name">𝑩𝒂𝑫𝒓𝒐𝑶𝒐𝑳𝒂</span> 
+                        <i class="fa-solid fa-circle-check verification-badge"></i>
+                    </span>
+                    <span class="current-activity" id="discord-activity">Offline / Resting</span>
+                </div>
+            </div>
+
+            <div class="social-icons-row">
+                <a href="https://discord.gg/YOUR_LINK" target="_blank" title="Discord"><i class="fa-brands fa-discord"></i></a>
+                <a href="https://youtube.com/YOUR_LINK" target="_blank" title="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                
+                <a href="https://kick.com/YOUR_LINK" target="_blank" title="Kick" class="kick-icon-link">
+                    <svg class="kick-svg" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M3 3h6v3H6v12h3v3H3V3zm11 0h4v4h-2V5h-2v4h4v4h-4v4h2v-2h2v4h-4V3zm5 5h2v4h-2V8z"/>
+                    </svg>
+                </a>
+                
+                <a href="https://tiktok.com/@YOUR_LINK" target="_blank" title="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+                <a href="https://instagram.com/YOUR_LINK" target="_blank" title="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            </div>
+
+            <div class="views-counter">
+                <i class="fa-solid fa-eye"></i> <span id="live-views-text">144</span>
+            </div>
+
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
